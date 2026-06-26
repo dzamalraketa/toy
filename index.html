@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Arena — магазин игрушек в Сухуме | Детские товары</title>
+
+<meta name="description" content="Arena — магазин игрушек и детских товаров в Сухуме. Игрушки, конструкторы, машинки, подарки и товары для детей всех возрастов.">
+
+<meta name="keywords" content="Arena Сухум, магазин игрушек Сухум, купить игрушки Абхазия, детский магазин Сухум">
+
+<meta name="robots" content="index, follow">
+
+<meta property="og:title" content="Arena — магазин игрушек в Сухуме">
+<meta property="og:description" content="Большой выбор игрушек и детских товаров">
+<meta property="og:type" content="website">
+
+<link rel="canonical" href="https://example.com">
+
+<meta name="theme-color" content="#d62828">
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"ToyStore",
+ "name":"Arena",
+ "telephone":"+79400000000",
+ "address":{
+   "@type":"PostalAddress",
+   "streetAddress":"ул. Агрба 6",
+   "addressLocality":"Сухум"
+ },
+ "openingHours":"Mo-Su 09:00-19:00"
+}
+</script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Arial, sans-serif;
+line-height:1.6;
+color:#222;
+background:#fafafa;
+}
+
+/* CONTAINER */
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+/* HEADER */
+
+header{
+position:fixed;
+width:100%;
+top:0;
+background:white;
+box-shadow:0 2px 15px rgba(0,0,0,.08);
+z-index:1000;
+}
+
+.nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 0;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#d62828;
+}
+
+.menu{
+display:flex;
+gap:40px;
+}
+
+.menu a{
+text-decoration:none;
+color:#333;
+font-weight:600;
+transition:.3s;
+}
+
+.menu a:hover{
+color:#d62828;
+}
+
+/* BURGER */
+
+.burger{
+display:none;
+font-size:30px;
+cursor:pointer;
+}
+
+.mobile-menu{
+display:none;
+background:white;
+padding:20px;
+border-top:1px solid #eee;
+}
+
+.mobile-menu a{
+display:block;
+padding:12px 0;
+text-decoration:none;
+color:#333;
+font-weight:600;
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url('https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=1600&q=80');
+
+background-size:cover;
+background-position:center;
+color:white;
+padding-top:100px;
+}
+
+.hero h1{
+font-size:64px;
+line-height:1.1;
+margin-bottom:20px;
+max-width:700px;
+}
+
+.hero p{
+font-size:22px;
+max-width:650px;
+margin-bottom:35px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 30px;
+background:#d62828;
+color:white;
+text-decoration:none;
+border-radius:10px;
+font-weight:bold;
+transition:.3s;
+margin-right:10px;
+}
+
+.btn:hover{
+transform:translateY(-2px);
+}
+
+.btn-green{
+background:#25d366;
+}
+
+/* SECTION */
+
+section{
+padding:100px 0;
+}
+
+.section-title{
+font-size:42px;
+margin-bottom:50px;
+text-align:center;
+}
+
+/* FEATURES */
+
+.features{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:18px;
+box-shadow:0 4px 20px rgba(0,0,0,.06);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#d62828;
+}
+
+/* ABOUT */
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+}
+
+.about-text{
+font-size:18px;
+color:#555;
+}
+
+/* CONTACT */
+
+.contact-box{
+background:white;
+padding:50px;
+border-radius:20px;
+box-shadow:0 4px 20px rgba(0,0,0,.08);
+}
+
+.contact-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+.map-box{
+background:#f5f5f5;
+padding:30px;
+border-radius:15px;
+text-align:center;
+}
+
+.map-box a{
+margin-top:20px;
+display:inline-block;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+padding:40px 0;
+text-align:center;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:42px;
+}
+
+.features{
+grid-template-columns:1fr 1fr;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+.contact-grid{
+grid-template-columns:1fr;
+}
+
+.menu{
+display:none;
+}
+
+.burger{
+display:block;
+}
+
+}
+
+@media(max-width:600px){
+
+.hero h1{
+font-size:34px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.features{
+grid-template-columns:1fr;
+}
+
+section{
+padding:70px 0;
+}
+
+.section-title{
+font-size:32px;
+}
+
+.btn{
+display:block;
+margin-bottom:15px;
+text-align:center;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container nav">
+
+<div class="logo">ARENA</div>
+
+<nav class="menu">
+
+<a href="#about">О магазине</a>
+<a href="#catalog">Ассортимент</a>
+<a href="#contacts">Контакты</a>
+
+</nav>
+
+<div class="burger" id="burger">
+☰
+</div>
+
+</div>
+
+<div class="mobile-menu" id="mobileMenu">
+
+<a href="#about">О магазине</a>
+<a href="#catalog">Ассортимент</a>
+<a href="#contacts">Контакты</a>
+
+</div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="container">
+
+<h1>
+Лучшие игрушки для детей в Сухуме
+</h1>
+
+<p>
+Большой выбор игрушек, машинок, подарков, конструкторов и товаров для детей любого возраста.
+</p>
+
+<a href="tel:+79400000000" class="btn">
+Позвонить
+</a>
+
+<a href="https://wa.me/79400000000" class="btn btn-green">
+WhatsApp
+</a>
+
+</div>
+
+</section>
+
+<!-- FEATURES -->
+
+<section id="catalog">
+
+<div class="container">
+
+<h2 class="section-title">
+Что вы найдете у нас
+</h2>
+
+<div class="features">
+
+<div class="card">
+
+<h3>Игрушки</h3>
+
+<p>
+Большой ассортимент качественных игрушек для детей.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Машинки</h3>
+
+<p>
+Коллекционные модели и игровые автомобили.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Конструкторы</h3>
+
+<p>
+Развивающие наборы для разных возрастов.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Подарки</h3>
+
+<p>
+Идеальные подарки для любого праздника.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<div class="container">
+
+<div class="about">
+
+<img
+src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1200&q=80"
+alt="Arena магазин игрушек">
+
+<div>
+
+<h2 style="margin-bottom:25px;">
+О магазине Arena
+</h2>
+
+<p class="about-text">
+
+Arena — магазин детских товаров в Сухуме.
+
+У нас представлен широкий ассортимент качественных игрушек, машинок, конструкторов и подарков.
+
+Мы стараемся предложить большой выбор товаров по доступной цене и помочь каждому клиенту найти лучший подарок.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACTS -->
+
+<section id="contacts">
+
+<div class="container">
+
+<h2 class="section-title">
+Контакты
+</h2>
+
+<div class="contact-box">
+
+<div class="contact-grid">
+
+<div>
+
+<p style="font-size:20px; margin-bottom:20px;">
+
+<b>Адрес:</b><br>
+г. Сухум<br>
+ул. Агрба, 6
+
+</p>
+
+<p style="font-size:20px; margin-bottom:20px;">
+
+<b>Телефон:</b><br>
++7 (940) 000-00-00
+
+</p>
+
+<p style="font-size:20px;">
+
+<b>Режим работы:</b><br>
+Ежедневно 09:00 – 19:00
+
+</p>
+
+</div>
+
+<div class="map-box">
+
+<h3>
+Мы на карте
+</h3>
+
+<p style="margin:20px 0;">
+Откройте маршрут через Яндекс Карты
+</p>
+
+<a
+href="https://yandex.ru/maps/?text=Сухум%20Агрба%206"
+target="_blank"
+class="btn">
+
+Открыть карту
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+© 2026 Arena • Сухум
+
+</div>
+
+</footer>
+
+<script>
+
+const burger = document.getElementById("burger");
+const mobileMenu = document.getElementById("mobileMenu");
+
+burger.addEventListener("click", function(){
+
+if(mobileMenu.style.display === "block"){
+mobileMenu.style.display = "none";
+}
+else{
+mobileMenu.style.display = "block";
+}
+
+});
+
+</script>
+
+</body>
+</html>
